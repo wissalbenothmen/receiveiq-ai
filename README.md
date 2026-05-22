@@ -67,31 +67,31 @@ flowchart LR
 
 ### Cold-chain monitoring
 
-<img src="docs/screenshots/02_cold_chain_monitoring.png" alt="Cold-chain monitoring view with temp-logger excursions." width="640">
+<img src="docs/screenshots/03_cold_chain_monitoring.png" alt="Cold-chain monitoring view with temp-logger excursions." width="640">
 
 ### Analytics + reporting
 
-<img src="docs/screenshots/03_analytics_reporting.png" alt="Analytics view with damage-mix and vendor-compliance trend." width="640">
+<img src="docs/screenshots/04_analytics_reporting.png" alt="Analytics view with damage-mix and vendor-compliance trend." width="640">
 
 ### Vendor compliance
 
-<img src="docs/screenshots/04_vendor_compliance.png" alt="Vendor-compliance scorecard." width="640">
+<img src="docs/screenshots/05_vendor_compliance.png" alt="Vendor-compliance scorecard." width="640">
 
 ### Receipts list
 
-<img src="docs/screenshots/05_receipts_list.png" alt="Receipts list across the dock door." width="640">
+<img src="docs/screenshots/08_receipts_list.png" alt="Receipts list across the dock door." width="640">
 
 ### Documents queue
 
-<img src="docs/screenshots/06_documents_queue.png" alt="Documents queue for BOL / packing-list OCR." width="640">
+<img src="docs/screenshots/09_documents_queue.png" alt="Documents queue for BOL / packing-list OCR." width="640">
 
 ### Purchase orders
 
-<img src="docs/screenshots/07_purchase_orders.png" alt="Purchase orders linked to inbound receipts." width="640">
+<img src="docs/screenshots/10_purchase_orders.png" alt="Purchase orders linked to inbound receipts." width="640">
 
 ### Discrepancies
 
-<img src="docs/screenshots/08_discrepancies.png" alt="Discrepancies table comparing PO vs received quantity." width="640">
+<img src="docs/screenshots/02_discrepancies.png" alt="Discrepancies table comparing PO vs received quantity." width="640">
 
 ## Stack
 
